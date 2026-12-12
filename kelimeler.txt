@@ -1,0 +1,65 @@
+# Günün kelimeleri. Her satır: YYYY-AA-GG kelime
+# Cuma günleri 6 harf, diğer günler 5 harf; uymayan satır yok sayılır.
+# Bir günü değiştirmek için kelimesini değiştirip kaydet. # ile başlayan satır okunmaz.
+# Aşağıdakiler test kelimeleridir.
+
+2026-12-12 sakız
+2026-12-13 gölge
+2026-12-14 huzur
+2026-12-15 filiz
+2026-12-16 köpük
+2026-12-17 mutlu
+2026-12-18 operet
+2026-12-19 kuzey
+2026-12-20 süngü
+2026-12-21 sorgu
+2026-12-22 ritim
+2026-12-23 hücre
+2026-12-24 sıfat
+2026-12-25 iletki
+2026-12-26 yorum
+2026-12-27 buhar
+2026-12-28 uygar
+2026-12-29 ekran
+2026-12-30 evcil
+2026-12-31 kavun
+2027-01-01 ibadet
+2027-01-02 altın
+2027-01-03 kabin
+2027-01-04 kesin
+2027-01-05 hazne
+2027-01-06 bakır
+2027-01-07 değer
+2027-01-08 üretim
+2027-01-09 havuz
+2027-01-10 buton
+2027-01-11 sirke
+2027-01-12 talih
+2027-01-13 göbek
+2027-01-14 noter
+2027-01-15 katmer
+2027-01-16 posta
+2027-01-17 göğüs
+2027-01-18 güven
+2027-01-19 anlam
+2027-01-20 nöbet
+2027-01-21 cephe
+2027-01-22 yaprak
+2027-01-23 ileri
+2027-01-24 pençe
+2027-01-25 patik
+2027-01-26 selam
+2027-01-27 nazar
+2027-01-28 tablo
+2027-01-29 şöhret
+2027-01-30 tatlı
+2027-01-31 çilek
+2027-02-01 fosil
+2027-02-02 tekne
+2027-02-03 çarık
+2027-02-04 hafta
+2027-02-05 dakika
+2027-02-06 nakit
+2027-02-07 yüzük
+2027-02-08 eksik
+2027-02-09 marka
